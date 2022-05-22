@@ -1,5 +1,3 @@
-# Home
-
 ## AWS CLI
 aws configure to setup auth
 
